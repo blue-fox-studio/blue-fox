@@ -24,12 +24,13 @@
   --line: rgba(18, 49, 71, 0.14);
   --orange: #ff6b36;
   --orange-deep: #a23c1c;
-  --yellow: #ffd45b;
+  --yellow: #ffe38a;
   --blue: #3d55e8;
   --blue-deep: #293fae;
-  --lavender: #e8e7ff;
-  --sky: #c4edff;
-  --mint: #dcecd4;
+  --lavender: #f0efff;
+  --sky: #e2f4fd;
+  --mint: #e9f3e3;
+  --hero-wash: #e8ecff;
   --green: #2d6e53;
   --green-deep: #20543e;
   --display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
@@ -408,10 +409,6 @@ a {
   padding-left: 0.38em;
 }
 
-.hero__accent {
-  color: var(--blue);
-}
-
 .hero__lede {
   max-width: 32rem;
   color: var(--ink-soft);
@@ -440,7 +437,7 @@ a {
   z-index: 0;
   inset: 5% 0 2% 3%;
   border-radius: 36% 34% 37% 32% / 34% 37% 33% 36%;
-  background: var(--yellow);
+  background: var(--hero-wash);
   transform: rotate(2deg);
 }
 
@@ -843,29 +840,29 @@ a {
 .app-page--milo {
   --app-accent: var(--orange);
   --app-accent-ink: var(--orange-deep);
-  --app-wash: #ffe08a;
-  --app-wash-deep: #ffd15e;
+  --app-wash: var(--yellow);
+  --app-wash-deep: #ffd970;
 }
 
 .app-page--otis {
   --app-accent: var(--blue);
   --app-accent-ink: var(--blue-deep);
   --app-wash: var(--lavender);
-  --app-wash-deep: #d7d7ff;
+  --app-wash-deep: #dfdcff;
 }
 
 .app-page--gallop {
   --app-accent: #1680b4;
   --app-accent-ink: #0f5a7e;
-  --app-wash: #c7eaf7;
-  --app-wash-deep: #b3dfef;
+  --app-wash: var(--sky);
+  --app-wash-deep: #cdecf9;
 }
 
 .app-page--tmw {
   --app-accent: var(--green);
   --app-accent-ink: var(--green-deep);
-  --app-wash: #dce9d4;
-  --app-wash-deep: #c8dcc0;
+  --app-wash: var(--mint);
+  --app-wash-deep: #d7e7cf;
 }
 
 .breadcrumb {
