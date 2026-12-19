@@ -27,10 +27,13 @@ Then open <http://127.0.0.1:8765/>.
 - `sitemap.xml`, `robots.txt` — search-engine files
 - Page-specific `<head>` metadata and JSON-LD live in each `index.html`
 
-## Color roles
+## Color palette
 
-The studio chrome uses warm white (`--paper`), ink (`--ink`), and blue (`--blue`) only.
+The site uses [Ocean Blue Serenity](https://coolors.co/palettes/trending) from Coolors’ trending palettes:
 
-- Blue is the sole studio action and feature accent.
-- App colors belong only to their app: Milo butter/berry, Otis lavender/blue, How’s My Gallop sky/cyan, Tell Me When sage/green.
-- There is no shared warm accent and no orange.
+`#03045E` · `#023E8A` · `#0077B6` · `#0096C7` · `#00B4D8` · `#48CAE4` · `#90E0EF` · `#ADE8F4` · `#CAF0F8`
+
+- Deep navy and ocean blue carry text, controls, and the services panel.
+- Cyan handles small live details.
+- The app cards and pages step through the four palest blues: `#CAF0F8`, `#ADE8F4`, `#90E0EF`, `#48CAE4`.
+- White is used for cards and buttons; no other hues are introduced by the site chrome.

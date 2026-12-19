@@ -16,21 +16,21 @@
 }
 
 :root {
-  --paper: #fffaf0;
-  --paper-bright: #fffefb;
-  --ink: #123147;
-  --ink-deep: #0c2635;
-  --ink-soft: #526773;
-  --line: rgba(18, 49, 71, 0.14);
-  --yellow: #ffe38a;
-  --blue: #3d55e8;
-  --blue-deep: #293fae;
-  --lavender: #f0efff;
-  --sky: #e2f4fd;
-  --mint: #e9f3e3;
-  --hero-wash: #e8ecff;
-  --green: #2d6e53;
-  --green-deep: #20543e;
+  /* Ocean Blue Serenity — https://coolors.co/palettes/trending */
+  --paper: #f4fbfd;
+  --paper-bright: #ffffff;
+  --ink: #03045e;
+  --ink-soft: #023e8a;
+  --line: rgba(3, 4, 94, 0.16);
+  --blue: #0077b6;
+  --blue-deep: #023e8a;
+  --blue-mid: #0096c7;
+  --cyan: #00b4d8;
+  --aqua: #48cae4;
+  --sky: #90e0ef;
+  --ice: #ade8f4;
+  --mist: #caf0f8;
+  --hero-wash: #caf0f8;
   --display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
   --sans: "Instrument Sans", "Trebuchet MS", sans-serif;
   --max: 1320px;
@@ -246,12 +246,12 @@ a {
   height: 0.52rem;
   flex: none;
   border-radius: 50%;
-  background: var(--blue);
+  background: var(--blue-mid);
   content: "";
 }
 
 .status--live::before {
-  background: #168066;
+  background: var(--cyan);
 }
 
 /* Header */
@@ -551,11 +551,11 @@ a {
 }
 
 .app-tile--milo {
-  background: var(--yellow);
+  background: var(--mist);
 }
 
 .app-tile--otis {
-  background: var(--lavender);
+  background: var(--ice);
 }
 
 .app-tile--gallop {
@@ -563,7 +563,7 @@ a {
 }
 
 .app-tile--tmw {
-  background: var(--mint);
+  background: var(--aqua);
 }
 
 .app-tile__icon {
@@ -662,7 +662,7 @@ a {
   overflow: hidden;
   padding: clamp(2rem, 5vw, 4.4rem);
   border-radius: clamp(2rem, 3.7vw, 3.4rem);
-  background: var(--blue);
+  background: var(--blue-deep);
   color: var(--paper-bright);
 }
 
@@ -700,7 +700,7 @@ a {
 .services-card__copy > p:last-child {
   max-width: 32rem;
   margin-top: 1.15rem;
-  color: #e7ebff;
+  color: var(--mist);
   font-size: clamp(1.05rem, 1.25vw, 1.2rem);
   line-height: 1.5;
 }
@@ -732,7 +732,7 @@ a {
 }
 
 .services-card__note {
-  color: #e2e8ff;
+  color: var(--ice);
   font-size: 0.86rem;
   line-height: 1.35;
 }
@@ -760,7 +760,7 @@ a {
 }
 
 .site-footer .brand__name em {
-  color: #bdcdd2;
+  color: var(--sky);
 }
 
 .site-footer nav {
@@ -772,7 +772,7 @@ a {
 .site-footer nav a {
   padding: 0.5rem 0.8rem;
   border-radius: 999px;
-  color: #dce6e7;
+  color: var(--ice);
   font-size: 0.9rem;
   font-weight: 560;
   text-decoration: none;
@@ -791,7 +791,7 @@ a {
   gap: 0.55rem 1.5rem;
   padding-top: 1.2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
-  color: #bdcbd0;
+  color: var(--sky);
   font-size: 0.82rem;
 }
 
@@ -806,31 +806,31 @@ a {
 /* App pages */
 
 .app-page--milo {
-  --app-accent: #c92b61;
-  --app-accent-ink: #9e224a;
-  --app-wash: var(--yellow);
-  --app-wash-deep: #ffd970;
+  --app-accent: var(--blue);
+  --app-accent-ink: var(--blue-deep);
+  --app-wash: var(--mist);
+  --app-wash-deep: var(--ice);
 }
 
 .app-page--otis {
   --app-accent: var(--blue);
   --app-accent-ink: var(--blue-deep);
-  --app-wash: var(--lavender);
-  --app-wash-deep: #dfdcff;
+  --app-wash: var(--ice);
+  --app-wash-deep: var(--sky);
 }
 
 .app-page--gallop {
-  --app-accent: #1680b4;
-  --app-accent-ink: #0f5a7e;
+  --app-accent: var(--blue);
+  --app-accent-ink: var(--blue-deep);
   --app-wash: var(--sky);
-  --app-wash-deep: #cdecf9;
+  --app-wash-deep: var(--aqua);
 }
 
 .app-page--tmw {
-  --app-accent: var(--green);
-  --app-accent-ink: var(--green-deep);
-  --app-wash: var(--mint);
-  --app-wash-deep: #d7e7cf;
+  --app-accent: var(--blue);
+  --app-accent-ink: var(--blue-deep);
+  --app-wash: var(--aqua);
+  --app-wash-deep: var(--cyan);
 }
 
 .breadcrumb {
@@ -1311,11 +1311,7 @@ a {
   gap: clamp(1.5rem, 4vw, 3.5rem);
   padding: clamp(1.5rem, 3.4vw, 2.5rem);
   border-radius: clamp(1.5rem, 3vw, 2.4rem);
-  background: var(--mint);
-}
-
-.case-callout--lavender {
-  background: var(--lavender);
+  background: var(--app-wash);
 }
 
 .case-callout img {
