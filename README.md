@@ -1,1 +1,26 @@
-# blue-fox
+# Blue Fox Studio website
+
+Source for [blue-fox-studio.com](https://blue-fox-studio.com), the website of Blue Fox Studio, LLC. It is a static HTML/CSS site with no build step, deployed by GitHub Pages from `main`.
+
+## Pages
+
+- `/` — studio home, apps, services, studio, and contact
+- `/apps/milo/` — Milo
+- `/apps/otis-events/` — Otis Events
+- `/policies/` — Terms & policies
+
+## Local preview
+
+```sh
+python3 -m http.server 8765
+```
+
+Then open <http://127.0.0.1:8765/>.
+
+## Structure
+
+- `assets/css/styles.css` — shared styling and responsive layouts
+- `assets/images/` — optimized app imagery and social cards
+- `assets/fonts/` — self-hosted Fraunces and Instrument Sans (SIL Open Font License)
+- `sitemap.xml`, `robots.txt` — search-engine files
+- Page-specific `<head>` metadata and JSON-LD live in each `index.html`
