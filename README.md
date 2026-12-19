@@ -26,3 +26,10 @@ Then open <http://127.0.0.1:8765/>.
 - `assets/fonts/` — self-hosted Bricolage Grotesque and Instrument Sans (SIL Open Font License)
 - `sitemap.xml`, `robots.txt` — search-engine files
 - Page-specific `<head>` metadata and JSON-LD live in each `index.html`
+
+## Color roles
+
+- Warm white (`--paper`) and ink (`--ink`) form the base.
+- Blue (`--blue`) is the primary action and feature accent.
+- Soft yellow, lavender, sky, and sage washes belong to app surfaces.
+- Orange is reserved for the studio spark mark.
