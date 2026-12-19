@@ -29,7 +29,8 @@ Then open <http://127.0.0.1:8765/>.
 
 ## Color roles
 
-- Warm white (`--paper`) and ink (`--ink`) form the base.
-- Blue (`--blue`) is the primary action and feature accent.
-- Soft yellow, lavender, sky, and sage washes belong to app surfaces.
-- Orange is reserved for the studio spark mark.
+The studio chrome uses warm white (`--paper`), ink (`--ink`), and blue (`--blue`) only.
+
+- Blue is the sole studio action and feature accent.
+- App colors belong only to their app: Milo butter/berry, Otis lavender/blue, How’s My Gallop sky/cyan, Tell Me When sage/green.
+- There is no shared warm accent and no orange.
