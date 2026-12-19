@@ -4,9 +4,11 @@ Source for [blue-fox-studio.com](https://blue-fox-studio.com), the website of Bl
 
 ## Pages
 
-- `/` — studio home, apps, services, studio, and contact
+- `/` — home, apps, services, and contact
 - `/apps/milo/` — Milo
 - `/apps/otis-events/` — Otis Events
+- `/apps/hows-my-gallop/` — How's My Gallop
+- `/apps/tell-me-when/` — Tell Me When
 - `/policies/` — Terms & policies
 
 ## Local preview
