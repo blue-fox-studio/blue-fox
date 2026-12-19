@@ -23,6 +23,6 @@ Then open <http://127.0.0.1:8765/>.
 
 - `assets/css/styles.css` — shared styling and responsive layouts
 - `assets/images/` — optimized app imagery and social cards
-- `assets/fonts/` — self-hosted Fraunces and Instrument Sans (SIL Open Font License)
+- `assets/fonts/` — self-hosted Bricolage Grotesque and Instrument Sans (SIL Open Font License)
 - `sitemap.xml`, `robots.txt` — search-engine files
 - Page-specific `<head>` metadata and JSON-LD live in each `index.html`

@@ -3,28 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blue Fox Studio — apps for phones, watches &amp; the web</title>
-  <meta name="description" content="Blue Fox Studio is an independent software studio in Salem, Oregon. We build apps for phones, watches, and the web, plus custom software.">
+  <title>Blue Fox Studio — iOS, Android, Apple Watch &amp; web apps</title>
+  <meta name="description" content="Blue Fox Studio is an independent software studio in Salem, Oregon. We build apps for iOS, Android, Apple Watch, and the web, plus custom software.">
   <link rel="canonical" href="https://blue-fox-studio.com/">
-  <meta name="theme-color" content="#f8f2e4">
+  <meta name="theme-color" content="#fffaf0">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Blue Fox Studio">
-  <meta property="og:title" content="Blue Fox Studio — apps for phones, watches &amp; the web">
-  <meta property="og:description" content="Independent software studio in Salem, Oregon. We make our own apps and build custom software.">
+  <meta property="og:title" content="Blue Fox Studio — iOS, Android, Apple Watch &amp; web apps">
+  <meta property="og:description" content="Independent software studio in Salem, Oregon. iOS, Android, Apple Watch, and web apps—plus custom software.">
   <meta property="og:url" content="https://blue-fox-studio.com/">
   <meta property="og:image" content="https://blue-fox-studio.com/assets/images/og-home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Blue Fox Studio — apps for phones, watches, and the web.">
+  <meta property="og:image:alt" content="Blue Fox Studio — iOS, Android, Apple Watch, and web apps.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Blue Fox Studio — apps for phones, watches &amp; the web">
-  <meta name="twitter:description" content="Independent software studio in Salem, Oregon. We make our own apps and build custom software.">
+  <meta name="twitter:title" content="Blue Fox Studio — iOS, Android, Apple Watch &amp; web apps">
+  <meta name="twitter:description" content="Independent software studio in Salem, Oregon. iOS, Android, Apple Watch, and web apps—plus custom software.">
   <meta name="twitter:image" content="https://blue-fox-studio.com/assets/images/og-home.png">
-  <link rel="preload" href="/assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/fraunces-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/instrument-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script type="application/ld+json">
@@ -37,7 +36,7 @@
         "name": "Blue Fox Studio, LLC",
         "url": "https://blue-fox-studio.com/",
         "email": "hello@blue-fox-studio.com",
-        "description": "Independent software studio in Salem, Oregon, building apps for phones, watches, and the web, plus custom software.",
+        "description": "Independent software studio in Salem, Oregon, building iOS, Android, Apple Watch, and web apps, plus custom software.",
         "logo": "https://blue-fox-studio.com/apple-touch-icon.png",
         "image": "https://blue-fox-studio.com/assets/images/og-home.png",
         "address": {
@@ -47,7 +46,7 @@
           "addressCountry": "US"
         },
         "sameAs": ["https://github.com/blue-fox-studio"],
-        "knowsAbout": ["Mobile app development", "Apple Watch app development", "Web application development", "Custom software development"]
+        "knowsAbout": ["iOS development", "Android development", "Apple Watch app development", "Web application development", "Custom software development"]
       },
       {
         "@type": "WebSite",
@@ -75,7 +74,7 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="/#apps">Apps</a>
         <a href="/#services">Services</a>
-        <a href="/#contact">Contact</a>
+        <a class="site-nav__cta" href="mailto:hello@blue-fox-studio.com">Say hello</a>
       </nav>
     </div>
   </header>
@@ -84,21 +83,17 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow">
-            <svg class="eyebrow__star" viewBox="0 0 64 64" aria-hidden="true">
-              <path fill="currentColor" d="M32 5c1.5 15 12 25.5 27 27-15 1.5-25.5 12-27 27C30.5 44 20 33.5 5 32 20 30.5 30.5 20 32 5Z"/>
-            </svg>
-            Independent software studio · Salem, Oregon
-          </p>
+          <p class="hero__badge"><span class="hero__badge-dot" aria-hidden="true"></span> Independent software studio · Salem, Oregon</p>
           <h1 id="hero-title">
             <span>Apps for</span>
-            <span>phones, <em>watches,</em></span>
-            <span>and the web.</span>
+            <span class="hero__accent">iOS, Android,</span>
+            <span class="hero__accent">Apple Watch,</span>
+            <span class="hero__accent">and the web.</span>
           </h1>
           <p class="hero__lede">We make our own apps and build custom software for other teams.</p>
           <div class="actions">
             <a class="button" href="#apps">See the apps <span class="button__arrow" aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#services">Start a project <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
@@ -137,76 +132,66 @@
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="wrap ticker__inner">
-        <span>Mobile apps</span><span class="ticker__star">✳</span>
-        <span>Apple Watch</span><span class="ticker__star">✳</span>
-        <span>Web</span><span class="ticker__star">✳</span>
-        <span>Custom software</span>
-      </div>
-    </div>
-
     <section class="work section" id="apps" aria-labelledby="apps-title">
       <div class="wrap">
         <header class="section-head">
           <div>
-            <p class="eyebrow">01 / Apps</p>
-            <h2 id="apps-title">Our apps.</h2>
+            <h2 id="apps-title">Our apps</h2>
           </div>
           <p class="section-head__lede">Four apps so far—for horse care, event discovery, pace tracking, and interval training.</p>
         </header>
 
         <div class="app-index">
           <article class="app-tile app-tile--milo" aria-labelledby="milo-tile-title">
-            <div class="app-tile__top">
-              <img class="app-tile__icon" src="/assets/images/milo-icon.webp" width="154" height="160" loading="lazy" alt="">
+            <img class="app-tile__icon" src="/assets/images/milo-icon.webp" width="154" height="160" loading="lazy" alt="">
+            <div class="app-tile__body">
+              <h3 class="app-tile__name" id="milo-tile-title">Milo</h3>
+              <p class="app-tile__text">Horse care, rides, and appointments in one app.</p>
               <div class="app-tile__meta">
                 <span class="status">Coming soon</span>
                 <span class="app-tile__platform">iOS + Android</span>
               </div>
             </div>
-            <h3 class="app-tile__name" id="milo-tile-title">Milo</h3>
-            <p class="app-tile__text">Horse care, rides, and appointments in one app.</p>
-            <a class="app-tile__link" href="/apps/milo/">More about Milo <span aria-hidden="true">→</span></a>
+            <a class="app-tile__link" href="/apps/milo/" aria-label="View Milo details"><span aria-hidden="true">→</span></a>
           </article>
 
           <article class="app-tile app-tile--otis" aria-labelledby="otis-tile-title">
-            <div class="app-tile__top">
-              <img class="app-tile__icon" src="/assets/images/otis-icon.webp" width="180" height="180" loading="lazy" alt="">
+            <img class="app-tile__icon" src="/assets/images/otis-icon.webp" width="180" height="180" loading="lazy" alt="">
+            <div class="app-tile__body">
+              <h3 class="app-tile__name" id="otis-tile-title">Otis Events</h3>
+              <p class="app-tile__text">Find equestrian events, venues, and live scores.</p>
               <div class="app-tile__meta">
                 <span class="status status--live">Live now</span>
                 <span class="app-tile__platform">Web</span>
               </div>
             </div>
-            <h3 class="app-tile__name" id="otis-tile-title">Otis Events</h3>
-            <p class="app-tile__text">Find equestrian events, venues, and live scores.</p>
-            <a class="app-tile__link" href="/apps/otis-events/">More about Otis Events <span aria-hidden="true">→</span></a>
+            <a class="app-tile__link" href="/apps/otis-events/" aria-label="View Otis Events details"><span aria-hidden="true">→</span></a>
           </article>
 
           <article class="app-tile app-tile--gallop" aria-labelledby="gallop-tile-title">
-            <div class="app-tile__top">
-              <img class="app-tile__icon" src="/assets/images/hows-my-gallop-icon.webp" width="360" height="360" loading="lazy" alt="">
+            <img class="app-tile__icon" src="/assets/images/hows-my-gallop-icon.webp" width="360" height="360" loading="lazy" alt="">
+            <div class="app-tile__body">
+              <h3 class="app-tile__name" id="gallop-tile-title">How’s My Gallop</h3>
+              <p class="app-tile__text">Live gallop pace on Apple Watch, with USEA speed zones.</p>
               <div class="app-tile__meta">
                 <span class="status">In development</span>
                 <span class="app-tile__platform">watchOS</span>
               </div>
             </div>
-            <h3 class="app-tile__name" id="gallop-tile-title">How’s My Gallop</h3>
-            <p class="app-tile__text">Live gallop pace on Apple Watch, with USEA speed zones.</p>
-            <a class="app-tile__link" href="/apps/hows-my-gallop/">More about How’s My Gallop <span aria-hidden="true">→</span></a>
+            <a class="app-tile__link" href="/apps/hows-my-gallop/" aria-label="View How’s My Gallop details"><span aria-hidden="true">→</span></a>
           </article>
 
           <article class="app-tile app-tile--tmw" aria-labelledby="tmw-tile-title">
-            <div class="app-tile__top">
-              <img class="app-tile__icon" src="/assets/images/tell-me-when-icon.webp" width="360" height="360" loading="lazy" alt="">
+            <img class="app-tile__icon" src="/assets/images/tell-me-when-icon.webp" width="360" height="360" loading="lazy" alt="">
+            <div class="app-tile__body">
+              <h3 class="app-tile__name" id="tmw-tile-title">Tell Me When</h3>
+              <p class="app-tile__text">An interval timer for equestrian, cardio, strength, and mobility workouts.</p>
               <div class="app-tile__meta">
                 <span class="status">In development</span>
                 <span class="app-tile__platform">iPhone + Apple Watch</span>
               </div>
             </div>
-            <h3 class="app-tile__name" id="tmw-tile-title">Tell Me When</h3>
-            <p class="app-tile__text">An interval timer for equestrian, cardio, strength, and mobility workouts.</p>
-            <a class="app-tile__link" href="/apps/tell-me-when/">More about Tell Me When <span aria-hidden="true">→</span></a>
+            <a class="app-tile__link" href="/apps/tell-me-when/" aria-label="View Tell Me When details"><span aria-hidden="true">→</span></a>
           </article>
         </div>
       </div>
@@ -214,45 +199,22 @@
 
     <section class="services section" id="services" aria-labelledby="services-title">
       <div class="wrap">
-        <header class="section-head">
-          <div>
-            <p class="eyebrow">02 / Services</p>
-            <h2 id="services-title">What we do.</h2>
+        <div class="services-card">
+          <div class="services-card__copy">
+            <p class="eyebrow eyebrow--light">Custom work</p>
+            <h2 id="services-title">Need something built?</h2>
+            <p>We also build mobile apps, web apps, and custom software for other teams.</p>
           </div>
-          <p class="section-head__lede">We build our own products and take on custom software projects.</p>
-        </header>
-
-        <ol class="service-list">
-          <li class="service">
-            <span class="service__number">01</span>
-            <h3>Mobile apps</h3>
-            <p>iPhone, iPad, Android, and Apple Watch.</p>
-          </li>
-          <li class="service">
-            <span class="service__number">02</span>
-            <h3>Custom software</h3>
-            <p>Web apps, APIs, dashboards, and internal tools.</p>
-          </li>
-          <li class="service">
-            <span class="service__number">03</span>
-            <h3>Technical guidance</h3>
-            <p>Code reviews, architecture, and a second opinion.</p>
-          </li>
-        </ol>
-
-        <p class="services__foot">Need something built? <a href="mailto:hello@blue-fox-studio.com">Email hello@blue-fox-studio.com →</a></p>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact__inner">
-        <div>
-          <p class="eyebrow">03 / Contact</p>
-          <h2 id="contact-title">Get in <em>touch.</em></h2>
-        </div>
-        <div class="contact__copy">
-          <p>Tell us what you’re working on. We typically reply within 24 hours.</p>
-          <a class="contact__email" href="mailto:hello@blue-fox-studio.com">hello@blue-fox-studio.com <span aria-hidden="true">↗</span></a>
+          <div class="services-card__side">
+            <ul class="service-tags" aria-label="Custom work services">
+              <li>Mobile apps</li>
+              <li>Web apps</li>
+              <li>Custom software</li>
+              <li>Technical guidance</li>
+            </ul>
+            <a class="button button--sun" href="mailto:hello@blue-fox-studio.com">Tell us about your project <span class="button__arrow" aria-hidden="true">↗</span></a>
+            <p class="services-card__note">We usually reply within 24 hours.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -270,14 +232,14 @@
         <nav aria-label="Footer">
           <a href="/#apps">Apps</a>
           <a href="/#services">Services</a>
-          <a href="/#contact">Contact</a>
+          <a href="mailto:hello@blue-fox-studio.com">Say hello</a>
           <a href="/policies/">Policies</a>
           <a href="https://github.com/blue-fox-studio" rel="me">GitHub ↗</a>
         </nav>
       </div>
       <div class="site-footer__bottom">
-        <p>© 2026 Blue Fox Studio, LLC. All rights reserved.</p>
-        <p>Salem, Oregon.</p>
+        <p>© 2026 Blue Fox Studio, LLC.</p>
+        <p><a href="mailto:hello@blue-fox-studio.com">hello@blue-fox-studio.com</a> · Salem, Oregon</p>
       </div>
     </div>
   </footer>
