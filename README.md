@@ -37,3 +37,7 @@ The site uses [Bold Hues](https://coolors.co/palettes/trending) from Coolors’ 
 - Electric blue is the main action color; pink and cyan are deliberate accents.
 - The app cards and pages use one matching surface tint each: Milo pink, Otis blue, How’s My Gallop cyan, Tell Me When violet.
 - White and a cool off-white are the only neutral additions.
+
+## Tech marks
+
+The app-card stack rows use locally stored, one-color marks from [Simple Icons](https://simpleicons.org), [Devicon](https://devicon.dev), and [Trace Logo's](https://trace-logos.ru). SwiftUI uses the Swift mark, and watchOS uses the Apple mark. These marks remain trademarks of their respective owners.
