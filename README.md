@@ -26,3 +26,14 @@ Then open <http://127.0.0.1:8765/>.
 - `assets/fonts/` — self-hosted Bricolage Grotesque and Instrument Sans (SIL Open Font License)
 - `sitemap.xml`, `robots.txt` — search-engine files
 - Page-specific `<head>` metadata and JSON-LD live in each `index.html`
+
+## Color palette
+
+The site uses [Bold Hues](https://coolors.co/palettes/trending) from Coolors’ trending palettes:
+
+`#F72585` · `#7209B7` · `#3A0CA3` · `#4361EE` · `#4CC9F0`
+
+- Deep indigo and violet carry type and deep surfaces.
+- Electric blue is the main action color; pink and cyan are deliberate accents.
+- The app cards and pages use one matching surface tint each: Milo pink, Otis blue, How’s My Gallop cyan, Tell Me When violet.
+- White and a cool off-white are the only neutral additions.
