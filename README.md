@@ -29,11 +29,11 @@ Then open <http://127.0.0.1:8765/>.
 
 ## Color palette
 
-The site uses [Ocean Blue Serenity](https://coolors.co/palettes/trending) from Coolors’ trending palettes:
+The site uses [Bold Hues](https://coolors.co/palettes/trending) from Coolors’ trending palettes:
 
-`#03045E` · `#023E8A` · `#0077B6` · `#0096C7` · `#00B4D8` · `#48CAE4` · `#90E0EF` · `#ADE8F4` · `#CAF0F8`
+`#F72585` · `#7209B7` · `#3A0CA3` · `#4361EE` · `#4CC9F0`
 
-- Deep navy and ocean blue carry text, controls, and the services panel.
-- Cyan handles small live details.
-- The app cards and pages step through the four palest blues: `#CAF0F8`, `#ADE8F4`, `#90E0EF`, `#48CAE4`.
-- White is used for cards and buttons; no other hues are introduced by the site chrome.
+- Deep indigo and violet carry type and deep surfaces.
+- Electric blue is the main action color; pink and cyan are deliberate accents.
+- The app cards and pages use one matching surface tint each: Milo pink, Otis blue, How’s My Gallop cyan, Tell Me When violet.
+- White and a cool off-white are the only neutral additions.
