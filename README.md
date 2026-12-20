@@ -5,11 +5,11 @@ Source for [blue-fox-studio.com](https://blue-fox-studio.com), the website of Bl
 ## Pages
 
 - `/` — home, apps, services, and contact
-- `/apps/milo/` — Milo
-- `/apps/otis-events/` — Otis Events
 - `/apps/hows-my-gallop/` — How's My Gallop
 - `/apps/tell-me-when/` — Tell Me When
 - `/policies/` — Terms & policies
+
+Milo and Otis Events link to their public sites at [ridewithmilo.com](https://ridewithmilo.com/) and [otisevents.com](https://otisevents.com/). Their old `/apps/milo/` and `/apps/otis-events/` URLs are small redirect pages.
 
 ## Local preview
 
