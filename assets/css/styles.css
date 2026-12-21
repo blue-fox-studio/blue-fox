@@ -2017,12 +2017,12 @@ a {
   position: absolute; inset: 6%; overflow: hidden;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   container-type: inline-size; border: 3px solid #101116; border-radius: 24% / 21%;
-  background: #ffd600; color: #101116;
+  background: rgb(100% 84% 0%); color: #000;
   font-family: ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif;
   font-weight: 750; line-height: 1.1;
 }
-.watch-demo[data-zone="novice"] { background: #fff; color: #101116; }
-.watch-demo[data-zone="training"] { background: #101116; color: #fff; }
+.watch-demo[data-zone="novice"] { background: #fff; color: #000; }
+.watch-demo[data-zone="training"] { background: #000; color: #fff; }
 .watch-demo__level { font-size: 7.5cqw; white-space: nowrap; }
 .watch-demo__speed { margin-block: 8% 5%; font-size: 35cqw; font-weight: 850; letter-spacing: -.065em; font-variant-numeric: tabular-nums; }
 .watch-demo__unit { font-size: 9cqw; }
@@ -2044,11 +2044,11 @@ a {
 .gallop-zone-face img { width: 100%; height: 100%; max-width: none; margin: 0; border: 3px solid #101116; border-radius: 24% / 21%; }
 .gallop-zone-face .watch-demo { inset: 6%; }
 .watch-demo[hidden] { display: none; }
-.watch-demo[data-zone="intro"] { background: #d9338c; color: #fff; }
-.watch-demo[data-zone="modified"] { background: #0f216b; color: #ff8c00; }
-.watch-demo[data-zone="prelim"] { background: #1a8c38; color: #fff; }
-.watch-demo[data-zone="intermediate"] { background: #cc1a26; color: #fff; }
-.watch-demo[data-zone="advanced"] { background: #0a40b8; color: #fff; }
+.watch-demo[data-zone="intro"] { background: rgb(85% 20% 55%); color: #fff; }
+.watch-demo[data-zone="modified"] { background: rgb(6% 13% 42%); color: rgb(100% 55% 0%); }
+.watch-demo[data-zone="prelim"] { background: rgb(10% 55% 22%); color: #fff; }
+.watch-demo[data-zone="intermediate"] { background: rgb(80% 10% 15%); color: #fff; }
+.watch-demo[data-zone="advanced"] { background: rgb(4% 25% 72%); color: #fff; }
 .gallop-zone-list button {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   width: 100%; min-height: 48px; padding: .75rem .65rem;
@@ -2073,3 +2073,65 @@ a {
 
   .gallop-zone-list button { padding-inline: .5rem; gap: .5rem; font-size: .9rem; }
 }
+
+.gallop-app-identity { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
+.gallop-app-identity img { width: 4.5rem; height: 4.5rem; border-radius: 23%; }
+.app-page--gallop .gallop-app-identity .eyebrow { margin-bottom: 0; }
+.gallop-session { padding-top: 1rem; }
+.gallop-session__intro { margin-bottom: 2rem; }
+.gallop-session__examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 6rem); }
+.gallop-session__stage { display: grid; place-items: center; min-height: 29rem; background: #edf0f5; border-radius: .6rem; padding: 2rem; }
+.gallop-controls-watch { width: 13rem; max-width: 70%; }
+.gallop-controls-face { position: absolute; inset: 6%; border: 3px solid #101116; border-radius: 24% / 21%; background: #fff; color: #000; display: flex; flex-direction: column; justify-content: center; padding: 12% 6%; container-type: inline-size; font-family: ui-rounded, system-ui, sans-serif; }
+.gallop-controls-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 4%; text-align: center; }
+.gallop-controls-stats > span { display: flex; flex-direction: column; align-items: center; }
+.gallop-controls-label { font-size: 7cqw; white-space: nowrap; opacity: .72; }
+.gallop-controls-stats strong { font-size: 16cqw; line-height: 1.5; }
+.gallop-controls-stats small { font-size: 7cqw; opacity: .6; }
+.gallop-controls-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; margin-top: 12%; }
+.gallop-controls-actions > span { display: grid; place-items: center; border-radius: 2rem; background: #000; color: #fff; font-size: 12cqw; line-height: 1.7; }
+.gallop-controls-actions > span:last-child { background: rgb(0 0 0 / 8%); color: #000; }
+.gallop-session__example figcaption { margin-top: 1.5rem; max-width: 29rem; }
+.gallop-session__example h3 { font: 600 1.4rem/1.3 var(--display); letter-spacing: -.02em; margin-bottom: .65rem; }
+.gallop-session__example p { color: #505a71; }
+.gallop-example-note { display: block; margin-top: .8rem; color: #626b7d; font-size: .75rem; }
+.gallop-workout-phone { width: 13rem; max-width: 100%; padding: 6px; border: 1px solid #85878d; border-radius: 2rem; background: #202126; box-shadow: 0 12px 24px -15px #19213570; }
+.gallop-workout-screen { position: relative; overflow: hidden; padding: 2.6rem .9rem 1.1rem; border-radius: 1.6rem; background: #111214; color: #f5f6f1; font-family: system-ui, sans-serif; }
+.gallop-workout-screen::before { content: ""; position: absolute; top: .6rem; left: 32%; width: 36%; height: .8rem; border-radius: 1rem; background: #030405; }
+/* Illustrative workout history, separate from the app’s own branding. */
+.gallop-workout-phone { width: 15rem; }
+.gallop-workout-screen { padding-inline: .7rem; }
+.fitness-summary-title { display: block; margin-bottom: 1rem; font-size: 1.2rem; letter-spacing: -.03em; }
+.fitness-section-title { font-size: .9rem; font-weight: 700; }
+.fitness-activity { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: .4rem; margin-top: .4rem; padding: .7rem; background: #232426; border-radius: .75rem; }
+.fitness-activity-stats { display: grid; gap: .35rem; font-size: .6rem; line-height: 1.2; }
+.fitness-activity-stats strong { display: block; color: #fa276b; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.fitness-activity-stats > span:nth-child(2) strong { color: #b3f62b; }
+.fitness-activity-stats > span:nth-child(3) strong { color: #38d7e9; }
+.fitness-activity-stats small { font-size: .5rem; }
+.fitness-rings { width: 100%; }
+.fitness-section-heading { display: flex; align-items: center; justify-content: space-between; margin: 1rem 0 .5rem; }
+.fitness-section-heading > span:last-child { font-size: .6rem; color: #b3f62b; }
+.fitness-workout-row { display: flex; align-items: center; gap: .55rem; margin-top: .35rem; padding: .55rem .6rem; border-radius: .7rem; background: #232426; }
+.fitness-workout-row > img { flex: 0 0 2rem; width: 2rem; height: 2rem; border-radius: 23%; }
+.fitness-workout-content { flex: 1; min-width: 0; }
+.fitness-workout-content > strong { display: block; font-size: .7rem; font-weight: 500; line-height: 1.2; }
+.fitness-workout-content > span { display: flex; align-items: baseline; justify-content: space-between; gap: .25rem; margin-top: .1rem; line-height: 1.1; }
+.fitness-workout-row b { color: #b3f62b; font-size: 1.2rem; font-weight: 400; font-variant-numeric: tabular-nums; letter-spacing: -.025em; }
+.fitness-workout-row small { color: #a5a7ab; font-size: .5rem; white-space: nowrap; }
+@media (max-width: 650px) {
+  .gallop-session__examples { grid-template-columns: 1fr; gap: 2.5rem; }
+  .gallop-session__stage { min-height: 26rem; }
+  .gallop-app-identity img { width: 3.5rem; height: 3.5rem; }
+}
+.gallop-session__example { min-width: 0; }
+.gallop-session__stage { grid-template-columns: minmax(0, 1fr); }
+.gallop-workout-phone { min-width: 0; justify-self: center; }
+.gallop-controls-watch { justify-self: center; }
+@media (max-width: 400px) {
+  .gallop-session__stage { padding: 1.25rem; }
+}
+
+.fitness-run-icon { display: grid; place-items: center; flex: 0 0 2rem; width: 2rem; height: 2rem; border-radius: 50%; background: #243c0d; color: #b3f62b; }
+.fitness-run-icon svg { width: 1.5rem; height: 1.5rem; }
+.fitness-workout-row .fitness-distance-unit { margin-left: .1rem; font-size: .65rem; color: inherit; }
