@@ -25,7 +25,7 @@
   <meta name="twitter:image" content="https://blue-fox-studio.com/assets/images/og-tell-me-when.png">
   <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/instrument-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=tmw-spacing-5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,58 +84,89 @@
 
         <div class="case-hero__inner">
           <div class="case-hero__copy">
-            <p class="eyebrow">Interval training</p>
+            <div class="tmw-identity"><img src="/assets/images/tell-me-when-icon.webp" width="360" height="360" alt="Tell Me When app icon"><p class="eyebrow">Interval training · iPhone + Apple Watch</p></div>
             <h1 class="case-hero__title case-hero__title--two" id="case-title"><span>Tell Me</span><span>When</span></h1>
-            <p class="case-hero__tagline">An interval timer for whatever you’re training.</p>
-            <p class="case-hero__lede">Build timed programs for equestrian, cardio, strength, and mobility sessions. Use it on iPhone or Apple Watch.</p>
+            <p class="case-hero__tagline">Your workout.<br>One interval at a time.</p>
+            <p class="case-hero__lede">A walk break, a longer jog, one last canter. Set the order and timing before you start, then let spoken cues tell you when to change.</p>
             <div class="case-hero__meta">
               <span class="status">In development</span>
               <span class="case-hero__meta-label">iOS + watchOS</span>
             </div>
+            <div class="case-hero__actions"><a class="button" href="#programs">See a session <span class="button__arrow" aria-hidden="true">↓</span></a><a class="text-link" href="mailto:hello@blue-fox-studio.com?subject=Tell%20Me%20When">Ask about the app ↗</a></div>
           </div>
 
-          <figure class="case-hero__art case-hero__art--tmw">
-            <img class="tmw-icon" src="/assets/images/tell-me-when-icon.webp" width="360" height="360" fetchpriority="high" alt="Tell Me When app icon: a stopwatch with a speaker symbol and colored interval segments.">
-            <ul class="tmw-types" aria-label="Program types">
-              <li>Equestrian</li>
-              <li>Cardio</li>
-              <li>Strength</li>
-              <li>Mobility</li>
-            </ul>
+          <figure class="tmw-product">
+            <div class="tmw-product__stage">
+              <img class="tmw-product__photo" src="/assets/images/tell-me-when-workout.webp" width="1600" height="1067" fetchpriority="high" alt="An athlete doing an outdoor agility drill between cones.">
+              <div class="tmw-phone" role="img" aria-label="Illustrative Tell Me When running screen: Sprint intervals program, Sprint, interval 2 of 5, 20 seconds remaining; Walk and Sprint are up next. Sample session.">
+                <span class="tmw-phone-buttons" aria-hidden="true"></span>
+                <div class="tmw-screen tmw-screen--runner" aria-hidden="true">
+                  <div class="tmw-phone-status"><span>9:41</span><span class="tmw-phone-island"></span><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M1 11V9h2v2zm4 0V6h2v5zm4 0V3h2v8zm4 0V1h2v10z" fill="currentColor"/><rect x="21" y="3" width="15" height="8" rx="2" fill="none" stroke="currentColor"/><rect x="23" y="5" width="11" height="4" rx="1" fill="currentColor"/><path d="M38 5v4" stroke="currentColor"/></svg></div>
+                  <div class="tmw-screen-top"><span>End</span><b>Sprint intervals</b><span>☼</span></div>
+                  <p class="tmw-screen-kicker">INTERVAL 2 / 5</p><strong class="tmw-current-action">Sprint</strong>
+                  <div class="tmw-dial"><div><span>REMAINING</span><strong>00:20</strong></div></div>
+                  <div class="tmw-screen-controls"><span>Ⅱ</span><span>▸▸</span></div>
+                  <div class="tmw-up-next"><p>UP NEXT <span>3 to go</span></p><div><i></i><b>Walk</b><span>01:00</span></div><div><i></i><b>Sprint</b><span>00:30</span></div></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Running screen preview · Illustrative session, not a screenshot.<br>Based on the app in development.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="case-section" aria-labelledby="tmw-inside-title">
-      <div class="wrap">
-        <header class="case-heading">
-          <div>
-            <p class="eyebrow">Inside Tell Me When</p>
-            <h2 id="tmw-inside-title">What it does.</h2>
-          </div>
-          <p class="case-heading__lede">Build a program, press start, follow the cues.</p>
+    <section class="case-section tmw-programs" id="programs" aria-labelledby="tmw-program-title">
+      <div class="wrap tmw-editorial tmw-programs-content">
+        <div class="tmw-programs-copy">
+        <header class="tmw-story tmw-programs-intro">
+          <p class="eyebrow">Custom interval programs</p>
+          <h2 id="tmw-program-title">Choose the activity.<br>Set the duration.</h2>
+          <p>A program is a sequence of timed intervals. Choose a program type—Equestrian, Cardio, Strength, or Mobility—then add activities from that category. Set how long each interval lasts and arrange them in the order you want.</p>
         </header>
-
-        <div class="feature-list">
-          <article class="feature">
-            <h3>Build a program</h3>
-            <p>List intervals in order. Choose an action, a duration, and a cue for each.</p>
-          </article>
-          <article class="feature">
-            <h3>Four kinds of training</h3>
-            <p>Equestrian, cardio, strength, and mobility actions are all in one catalog.</p>
-          </article>
-          <article class="feature">
-            <h3>Cues you can hear</h3>
-            <p>Use spoken cues, beeps, or silence.</p>
-          </article>
-          <article class="feature">
-            <h3>iPhone and Apple Watch</h3>
-            <p>Follow each interval, see what’s next, and record the workout in Apple Health.</p>
-          </article>
+          <div class="tmw-categories">
+            <h3>Available activities</h3>
+            <dl class="tmw-training-list">
+              <div><dt>Equestrian</dt><dd>Walk, Trot, Canter, Gallop</dd></div>
+              <div><dt>Cardio</dt><dd>Walk, Jog, Run, Sprint</dd></div>
+              <div><dt>Strength</dt><dd>Lunge, Squat, Push-up, Plank, Row, Deadlift, Burpee</dd></div>
+              <div><dt>Mobility</dt><dd>Stretch, Hip Opener, Foam Roll</dd></div>
+            </dl>
+          </div>
         </div>
+          <figure class="tmw-program-preview">
+            <div class="tmw-phone" role="img" aria-label="Illustrative Tell Me When program screen: Walk and jog, Cardio, 15 minutes, 5 intervals. Walk 5 minutes, Jog 3 minutes, Walk 2 minutes, Jog 3 minutes, Walk 2 minutes.">
+              <span class="tmw-phone-buttons" aria-hidden="true"></span>
+              <div class="tmw-screen tmw-screen--program" aria-hidden="true">
+                <div class="tmw-phone-status"><span>9:41</span><span class="tmw-phone-island"></span><svg viewBox="0 0 40 14"><path d="M1 11V9h2v2zm4 0V6h2v5zm4 0V3h2v8zm4 0V1h2v10z" fill="currentColor"/><rect x="21" y="3" width="15" height="8" rx="2" fill="none" stroke="currentColor"/><rect x="23" y="5" width="11" height="4" rx="1" fill="currentColor"/></svg></div>
+                <div class="tmw-program-nav"><span>‹ Programs</span><span>•••</span></div>
+                <strong class="tmw-program-name">Walk &amp; jog</strong>
+                <p class="tmw-program-meta">Cardio · 15 min · 5 intervals</p>
+                <p class="tmw-program-label">TIME BY ACTIVITY</p>
+                <div class="tmw-program-totals"><div>Walk <b>09:00</b></div><div>Jog <b>06:00</b></div></div>
+                <p class="tmw-program-label">INTERVALS</p>
+                <ol class="tmw-program-rows"><li><span>1</span><b>Walk</b><span>05:00</span></li><li><span>2</span><b>Jog</b><span>03:00</span></li><li><span>3</span><b>Walk</b><span>02:00</span></li><li><span>4</span><b>Jog</b><span>03:00</span></li><li><span>5</span><b>Walk</b><span>02:00</span></li></ol>
+                <div class="tmw-program-start">▶ &nbsp; Start session</div>
+              </div>
+            </div>
+            <figcaption>Program screen preview · Based on the app in development.</figcaption>
+          </figure>
       </div>
+    </section>
+
+    <section class="case-section tmw-cues" aria-labelledby="tmw-cues-title">
+      <div class="wrap tmw-editorial">
+        <div class="tmw-story"><p class="eyebrow">While you’re moving</p><h2 id="tmw-cues-title">Let the next cue<br>come to you.</h2><p>You’ve already made the plan. Follow each interval on your iPhone or Apple Watch, with the next action in view when you need a look ahead.</p></div>
+        <ol class="tmw-details">
+          <li><span>01</span><div><h3>Hear when it’s time to change</h3><p>Choose spoken cues, a beep, or silence for each interval. Add your own cue text to make instructions useful to you.</p></div></li>
+          <li><span>02</span><div><h3>Choose your cardio coach</h3><p>Keep it to just the cues, add an encouraging voice, or try Drill Sergeant. Choose a coach before starting a cardio session.</p></div></li>
+          <li><span>03</span><div><h3>Keep the session in Apple Health</h3><p>At the end, choose Save to Apple Health or finish without saving. Saved workouts appear in the app’s History, with Health access enabled.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="case-section tmw-availability" aria-labelledby="tmw-availability-title">
+      <div class="wrap"><div><p class="eyebrow">In development</p><h2 id="tmw-availability-title">A timer worth making time for.</h2><p>Tell Me When is being built for iPhone and Apple Watch. Have a training routine you’d like it to handle? We’d like to hear about it.</p></div><a class="button" href="mailto:hello@blue-fox-studio.com?subject=Tell%20Me%20When">Get in touch <span class="button__arrow" aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="more-apps" aria-labelledby="more-apps-title">
