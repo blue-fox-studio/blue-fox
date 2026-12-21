@@ -2133,3 +2133,7 @@ a {
 @media (max-width: 400px) {
   .gallop-session__stage { padding: 1.25rem; }
 }
+
+.fitness-run-icon { display: grid; place-items: center; flex: 0 0 2rem; width: 2rem; height: 2rem; border-radius: 50%; background: #243c0d; color: #b3f62b; }
+.fitness-run-icon svg { width: 1.5rem; height: 1.5rem; }
+.fitness-workout-row .fitness-distance-unit { margin-left: .1rem; font-size: .65rem; color: inherit; }
