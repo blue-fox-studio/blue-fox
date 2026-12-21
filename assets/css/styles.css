@@ -2119,8 +2119,6 @@ a {
 .fitness-workout-content > span { display: flex; align-items: baseline; justify-content: space-between; gap: .25rem; margin-top: .1rem; line-height: 1.1; }
 .fitness-workout-row b { color: #b3f62b; font-size: 1.2rem; font-weight: 400; font-variant-numeric: tabular-nums; letter-spacing: -.025em; }
 .fitness-workout-row small { color: #a5a7ab; font-size: .5rem; white-space: nowrap; }
-.gallop-workout-brand { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; font-size: .8rem; font-weight: 600; }
-.gallop-workout-brand img { width: 2.4rem; height: 2.4rem; border-radius: 23%; }
 @media (max-width: 650px) {
   .gallop-session__examples { grid-template-columns: 1fr; gap: 2.5rem; }
   .gallop-session__stage { min-height: 26rem; }
