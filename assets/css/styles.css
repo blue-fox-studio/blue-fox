@@ -2098,17 +2098,36 @@ a {
 .gallop-workout-phone { width: 13rem; max-width: 100%; padding: 6px; border: 1px solid #85878d; border-radius: 2rem; background: #202126; box-shadow: 0 12px 24px -15px #19213570; }
 .gallop-workout-screen { position: relative; overflow: hidden; padding: 2.6rem .9rem 1.1rem; border-radius: 1.6rem; background: #111214; color: #f5f6f1; font-family: system-ui, sans-serif; }
 .gallop-workout-screen::before { content: ""; position: absolute; top: .6rem; left: 32%; width: 36%; height: .8rem; border-radius: 1rem; background: #030405; }
-.gallop-workout-back { display: block; color: #b9f74b; font-size: .65rem; }
-.gallop-workout-symbol { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; margin-top: 1rem; border-radius: 50%; background: #b9f74b; color: #1f3112; font-size: 1.5rem; }
-.gallop-workout-title { display: block; margin-top: .5rem; font-size: 1rem; }
-.gallop-workout-date { display: block; margin-top: .3rem; color: #a3a6a9; font-size: .6rem; }
-.gallop-workout-time { margin-block: 1rem; padding-block: .7rem; border-block: 1px solid #34363b; }
-.gallop-workout-time span { display: block; font-size: .65rem; }
-.gallop-workout-time strong { display: block; color: #d7ef4a; font-size: 1.7rem; font-weight: 400; }
-.gallop-workout-route-label { font-size: .75rem; font-weight: 600; }
-.gallop-workout-map { width: 100%; margin-top: .5rem; border-radius: .4rem; }
+/* Illustrative workout history, separate from the app’s own branding. */
+.gallop-workout-phone { width: 15rem; }
+.gallop-workout-screen { padding-inline: .7rem; min-height: 26rem; }
+.fitness-summary-title { display: block; margin-bottom: 1rem; font-size: 1.2rem; letter-spacing: -.03em; }
+.fitness-section-title { font-size: .9rem; font-weight: 700; }
+.fitness-activity { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: .4rem; margin-top: .4rem; padding: .7rem; background: #232426; border-radius: .75rem; }
+.fitness-activity-stats { display: grid; gap: .35rem; font-size: .6rem; line-height: 1.2; }
+.fitness-activity-stats strong { display: block; color: #fa276b; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.fitness-activity-stats > span:nth-child(2) strong { color: #b3f62b; }
+.fitness-activity-stats > span:nth-child(3) strong { color: #38d7e9; }
+.fitness-activity-stats small { font-size: .5rem; }
+.fitness-rings { width: 100%; }
+.fitness-section-heading { display: flex; align-items: center; justify-content: space-between; margin: 1rem 0 .5rem; }
+.fitness-section-heading > span:last-child { font-size: .6rem; color: #b3f62b; }
+.fitness-workout-row { margin-top: .4rem; padding: .65rem .7rem; border-radius: .7rem; background: #232426; }
+.fitness-workout-row > strong { font-size: .75rem; font-weight: 500; }
+.fitness-workout-row > span { display: flex; align-items: baseline; justify-content: space-between; gap: .4rem; margin-top: .2rem; }
+.fitness-workout-row b { color: #b3f62b; font-size: 1.25rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+.fitness-workout-row small { color: #a5a7ab; font-size: .55rem; }
+.gallop-workout-brand { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; font-size: .8rem; font-weight: 600; }
+.gallop-workout-brand img { width: 2.4rem; height: 2.4rem; border-radius: 23%; }
 @media (max-width: 650px) {
   .gallop-session__examples { grid-template-columns: 1fr; gap: 2.5rem; }
   .gallop-session__stage { min-height: 26rem; }
   .gallop-app-identity img { width: 3.5rem; height: 3.5rem; }
+}
+.gallop-session__example { min-width: 0; }
+.gallop-session__stage { grid-template-columns: minmax(0, 1fr); }
+.gallop-workout-phone { min-width: 0; justify-self: center; }
+.gallop-controls-watch { justify-self: center; }
+@media (max-width: 400px) {
+  .gallop-session__stage { padding: 1.25rem; }
 }
