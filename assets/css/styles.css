@@ -2131,3 +2131,9 @@ a {
 @media (max-width: 400px) {
   .gallop-session__stage { padding: 1.25rem; }
 }
+
+.fitness-workout-row { display: grid; grid-template-columns: 2rem minmax(0, 1fr); column-gap: .55rem; align-items: center; }
+.fitness-workout-row > img { grid-column: 1; grid-row: 1 / 3; width: 2rem; height: 2rem; border-radius: 23%; }
+.fitness-workout-row > strong, .fitness-workout-row > span { grid-column: 2; }
+.fitness-workout-row > strong { font-size: .68rem; }
+.fitness-workout-row b { font-size: 1.05rem; }
