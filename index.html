@@ -94,7 +94,7 @@
           </div>
         </div>
 
-        <div class="hero-art">
+        <div class="hero-art" data-watch-container>
           <div class="hero-art__backdrop" aria-hidden="true"></div>
 
           <a class="hero-device hero-device--laptop" href="https://otisevents.com/" target="_blank" rel="noopener" aria-label="Otis Events — opens otisevents.com in a new tab">
@@ -108,12 +108,14 @@
 
           <a class="hero-device hero-device--phone" href="https://ridewithmilo.com/" target="_blank" rel="noopener" aria-label="Milo — opens ridewithmilo.com in a new tab">
             <span class="hero-phone">
+              <span class="hero-phone__viewport">
               <img class="hero-phone__screen" src="/assets/images/hero-milo.webp" width="696" height="1368" fetchpriority="high" alt="">
+              </span>
             </span>
           </a>
 
           <a class="hero-device hero-device--watch" href="/apps/hows-my-gallop/" aria-label="How’s My Gallop — view the app page">
-            <span class="hero-watch" aria-hidden="true">
+            <span class="hero-watch" data-watch-demo aria-hidden="true">
               <span class="hero-watch__band"></span>
               <span class="hero-watch__case">
                 <img class="hero-watch__screen" src="/assets/images/hows-my-gallop-yellow.webp" width="416" height="412" alt="">
@@ -121,6 +123,7 @@
               <span class="hero-watch__crown"></span>
             </span>
           </a>
+          <button class="watch-demo-toggle watch-demo-toggle--home" type="button" data-watch-toggle hidden>Pause pace demo</button>
         </div>
       </div>
     </section>
@@ -267,5 +270,6 @@
       </div>
     </div>
   </footer>
+  <script src="/assets/js/watch-demo.js" defer></script>
 </body>
 </html>
